@@ -1,0 +1,1 @@
+[link](https://docs.google.com/document/d/1r2Au80YvklNVAh5D9h6XqNAz82jLzjBlrKrV2UX-wbE/edit?usp=sharing)
